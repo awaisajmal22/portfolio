@@ -1,0 +1,324 @@
+{
+  "personal": {
+    "name": "Awais Ajmal",
+    "title": "Flutter Developer",
+    "email": "awaisajmal22@gmail.com",
+    "phone": "+92 314 6800808",
+    "location": "Rahim Yar Khan, Pakistan",
+    "github": "https://www.github.com/awaisajmal22",
+    "image": "assets/profile.jpeg",
+    "summary": "Dynamic Flutter Developer with 5 years of extensive experience crafting cross-platform mobile applications. Passionate about user-centric design, clean architecture, and agile delivery."
+  },
+  "stats": {
+    "yearsExperience": "5+",
+    "projectsDelivered": "15+",
+    "companies": 3,
+    "education": "BS CS — Hamdard University"
+  },
+  "about": [
+    "Dynamic Flutter Developer with 4 years of extensive experience in creating and enhancing mobile applications using the Flutter framework. Proficient in collaborating with cross-functional teams to deliver user-centric designs and innovative features.",
+    "Expertise in optimizing application performance and implementing robust testing protocols, ensuring high-quality software delivery. Committed to agile methodologies to drive productivity and project success, while fostering best practices within development teams."
+  ],
+  "experience": [
+    {
+      "company": "Vconekt LLC",
+      "role": "Flutter Developer",
+      "period": "May 2023 — Present",
+      "location": "Remote, Pakistan",
+      "description": "Developing and maintaining production-grade Flutter applications with real-time features. Leading AdMob monetisation strategies, Socket.IO integrations for live-tracking apps, and 3D model rendering. Collaborating with cross-functional teams and managing CI/CD pipelines via Codemagic.",
+      "technologies": ["Flutter", "Dart", "Socket.IO", "AdMob", "Firebase", "BLoC", "Codemagic", "3D Models"]
+    },
+    {
+      "company": "ArtxPro",
+      "role": "Flutter Developer",
+      "period": "Aug 2023 — Mar 2024",
+      "location": "Karachi, Pakistan",
+      "description": "Developed user-friendly mobile apps with Flutter focusing on e-commerce and marketplace features. Integrated payment gateways (Stripe), push notifications (FCM/OneSignal), and deep linking. Conducted code reviews for best practices and participated in agile sprints.",
+      "technologies": ["Flutter", "Stripe", "FCM", "Deep Links", "GetX", "REST APIs", "Git Flow"]
+    },
+    {
+      "company": "Builtin Soft Pvt LTD",
+      "role": "Flutter Developer Intern",
+      "period": "Jun 2022 — Mar 2023",
+      "location": "Rahim Yar Khan, Pakistan",
+      "description": "Assisted in cross-platform mobile app development. Implemented UI components with custom animations (Lottie/Rive), integrated REST APIs, and gained hands-on experience with state management (GetX/BLoC), Firebase services, and Google Maps.",
+      "technologies": ["Flutter", "Dart", "Firebase", "Google Maps", "Lottie", "GetX", "Postman"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Mobile Development",
+      "skills": [
+        { "name": "Flutter", "level": 95 },
+        { "name": "Dart", "level": 92 },
+        { "name": "Android (Kotlin/Java)", "level": 72 },
+        { "name": "iOS Deployment", "level": 75 },
+        { "name": "3D Model Integration (model_viewer)", "level": 70 }
+      ]
+    },
+    {
+      "category": "State Management & Architecture",
+      "skills": [
+        { "name": "BLoC / Cubit", "level": 88 },
+        { "name": "GetX", "level": 88 },
+        { "name": "Provider / Riverpod", "level": 82 },
+        { "name": "Clean Architecture", "level": 85 },
+        { "name": "MVVM / MVC", "level": 80 }
+      ]
+    },
+    {
+      "category": "Backend & Real-Time",
+      "skills": [
+        { "name": "Firebase (Auth, Firestore, FCM)", "level": 90 },
+        { "name": "REST APIs / Postman", "level": 88 },
+        { "name": "Socket.IO / WebSockets", "level": 78 },
+        { "name": "Node.js (basics)", "level": 68 },
+        { "name": "GraphQL", "level": 65 }
+      ]
+    },
+    {
+      "category": "Monetisation & Ads",
+      "skills": [
+        { "name": "Google AdMob\n(Banner, Interstitial, Rewarded)", "level": 85 },
+        { "name": "In-App Purchases", "level": 75 },
+        { "name": "Stripe / Payment Integration", "level": 78 }
+      ]
+    },
+    {
+      "category": "DevOps & Tools",
+      "skills": [
+        { "name": "Git & GitHub", "level": 85 },
+        { "name": "CI/CD (Codemagic / Fastlane)", "level": 80 },
+        { "name": "Version Control (Git Flow)", "level": 83 },
+        { "name": "App Store & Play Store Publishing", "level": 88 },
+        { "name": "Jira / Trello", "level": 80 }
+      ]
+    },
+    {
+      "category": "Storage & Databases",
+      "skills": [
+        { "name": "Hive / Sqflite", "level": 78 },
+        { "name": "SharedPreferences", "level": 85 },
+        { "name": "Cloud Firestore", "level": 85 },
+        { "name": "SQLite", "level": 75 }
+      ]
+    },
+    {
+      "category": "UI / UX & Maps",
+      "skills": [
+        { "name": "Material Design / Cupertino", "level": 90 },
+        { "name": "Custom Animations (Rive / Lottie)", "level": 78 },
+        { "name": "Google Maps / MapBox", "level": 85 },
+        { "name": "Responsive & Adaptive Layouts", "level": 88 },
+        { "name": "Figma to Flutter", "level": 80 }
+      ]
+    },
+    {
+      "category": "Other Technologies",
+      "skills": [
+        { "name": "ChatGPT / OpenAI API", "level": 75 },
+        { "name": "Push Notifications (FCM / OneSignal)", "level": 85 },
+        { "name": "Deep Linking / Dynamic Links", "level": 78 },
+        { "name": "C++", "level": 70 },
+        { "name": "Agile / Scrum Methodology", "level": 82 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Khurshid Answers",
+      "description": "IPS ChatBot app for Pakistani students to ask queries related to IPS and get instant answers powered by AI.",
+      "tags": ["Flutter", "Dart", "AI ChatBot", "Firebase", "AdMob"],
+      "highlights": ["Real-time AI responses", "Push notifications", "AdMob monetisation"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.chatbot.ipspka",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/mPKLMZnAa0D45dOCpIzCGSL869NCp5ih_eK1IiprYISoheR1JHH1jv3gVARVL2AXhDo=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/jF6nIiPdc0j2A28pSLZ5g_PCCyMuLDIVTLJ2qHE8wcvlW6o7CkIApRkuk1mur5OfgVYzd1ohepaN4Xb2sH-V=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/Nanept7D2JINZDVDghNAqA5AhCJ3rWDspE4qTYYKE6hrBPdoLYiPmNsscQP1dJRenw=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/ztosK5cMtwNF1jrm1xV42zLA6GxotBpveJR66dmIcgCEW6EsDDduLtB4L4gvopNCbrAP=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/F_0mlvWzuKfu5pUhC16km5o0Dniz_ldPTM3Jyi8FWi5_Od8d4j9BEcyD1ZY4RT4sUEg7=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Giblie PlayBox",
+      "description": "Generate images using ChatGPT API — select from Ghibli-style art and convert any photo into that style.",
+      "tags": ["Flutter", "Dart", "ChatGPT API", "AdMob"],
+      "highlights": ["OpenAI integration", "Image processing", "Rewarded ads"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vconekt.ghiblieplay",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/Y5ig6goGos_E1mJQZluZxvs-lwRXBCpI_9TyLnKi9whw6Fbl6J3MPbThgQ_labsB_A=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/qXqBBwigUQro7kStJK9BQyFPdwINJQsB8k1eaQPUtln46lSg6BcwQK2zPZ-Uy_B9wAc=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/eqjwAoREMRKd-aW7r9rbFL9I1H8sHEXUP7KcpFQhxJAms7BKSsm_frkXgD9v2S8m4YbD=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/Xr7HTW5ET5r-JcFIbjNbhVJPdzMBNELi9-iQyCOBvRflb22cbe8ENFsK5Q2COXPKZg=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "G-Driver & G-Baika",
+      "description": "Uber-like ride apps for Gilgit province with MapBox, Google Maps, live location tracking, and real-time socket communication.",
+      "tags": ["Flutter", "MapBox", "Google Maps", "Socket.IO", "BLoC"],
+      "highlights": ["Real-time tracking via WebSockets", "Dual driver/rider apps", "Live ETA updates"],
+      "playStoreRider": "https://play.google.com/store/apps/details?id=com.vconekt.rider_app",
+      "playStoreDriver": "https://play.google.com/store/apps/details?id=com.vconekt.driver_app",
+          "appStoreRider":null,
+          "appStoreDriver":null,
+
+      "images":[
+        "https://play-lh.googleusercontent.com/Ey_9oWsUfm9HOFJB9h6dt5MngAPvEzLQhz_ZfMzFYICWQ-dU3QVu6dg1H285-TRim6To=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/O9V12ZTcRbCKcDSQvJf3maIt6gYbqzYELLVjLFZpw6F4mpikDEWTakwwxo54OiT_9YHl=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/ERHrpa5K7dfIDXh3izMM9Scv0rgWpj-nVpcbYR519bsoHrRBxTuXDbVuo4vLJwK_Ug=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/0P5QwJH8E7y35I_Yv4kG-8z5mnc04_aj0_M2EVagSZqsuzDYq289yKV1PS-JfXRl3Q=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/VRySYVLguFt9cZdyIrb6G5WNo8lPsxYDdXhSaFxSI92gAz-ofYhYPDG7DvXKAFTwrQ=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/OM5-Mf6lgOpWGRMXhcRUfGvvjJi1iH1i_IWXz1CkjCBFroEtIMM-XWjqNh7ppw3taAZZ=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/ICMlwPgnZKMHJAq-iv5X-tTa3Y-ayjwSzWPyLjbdVU2s4bNEIJWYKd4E5WWaY6CWgNc=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/QxhfI7Uwe7dblpsMgiakmjDDEAx2d58YyQRWloenn72RyTl_uBiE8PetyxtyhCzbfbs=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "HRMS",
+      "description": "Recruiter/worker dual-sided app for tracking daily and weekly working hours with approval workflow and push notifications.",
+      "tags": ["Flutter", "Dart", "Firebase", "FCM", "CI/CD"],
+      "highlights": ["Role-based access", "Automated time tracking", "Codemagic CI/CD pipeline"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vconekt.hrm_manager",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/Y1hUN3qkXqUAeHBlta6bxjqIeZO24d3oMvuokXRFpOA--FWeV5ja_fwNQ3mrk1vza5c=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/FaBcExRCLu6r2rUGr-2xyVm0qLN5vzHidoR0MRvxIb3sXjN_HA7IfWIrViJMZnbUJQ=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/YDCoOb-vypaZaoTPqoySOf2fWHOZ91p6aBhfI6AAxTSLIUNGyvDBYTp_dvYaIYcXFJQ3=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/aEXmqOpNcKtVrG7nYqFNZ4yWvXRklyc5tChKkUGaw2VWDELOfm-8cyBmX8nOTUtZoV8=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/JOqgAX9e0_y3gDhYJj9AgTwmb46Ei3gX6SFqZs9nYbCgnfogRUbEklT3gj_4Z72XsQ=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Virtual WardRobe",
+      "description": "Try shoes, pants, and shirts virtually using 3D model rendering. AI-powered fashion suggestions for the latest trends.",
+      "tags": ["Flutter", "3D Models", "AI", "AR", "model_viewer"],
+      "highlights": ["3D garment rendering", "AI style suggestions", "Augmented reality try-on"],
+      "images":[]
+    },
+    {
+      "name": "Monroo",
+      "description": "Two-sided marketplace — users hire scouts for parties and events, with real-time chat via Socket.IO and integrated payments.",
+      "tags": ["Flutter", "Payments", "Socket.IO", "Stripe"],
+      "highlights": ["Real-time messaging", "Stripe payments", "Geo-based scout discovery"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vconekt.monroo",
+          "appStore":null,
+      "images":[
+"https://play-lh.googleusercontent.com/WZCVMMNX4ZvxIV8l4CNvmxcFyJARFke8Sjk1hwoP-j-9nhSo2lp6fjc7hnJwCSSehA=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/QtcqIKYdXo_kIwdh4Du_VK6zXKqDD03fQKOgN2uITAuHyf6RfynCUziCP-1N_bkBpQ=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/NygK5mc-W1yFuEr6B-Vbzs9WDfxL-fRcoFqswy0L7Uay3x8YxcavqhuFwSuXngAQhKw=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/1Q5BqDnKJLu0YOBQK8UeZWCr_URjZrLp_e2dvppFuc1g2UnNigiEhUtmq0rc63o0WT8=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/y3V6KpFUzSYXrj7nlWg-VS5cOK2vzybA3C68T60ws72wTY8ztxZPCQVqn8IRTJDLur0=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Candy Fandy",
+      "description": "E-commerce app for buying candies and chocolates — browse collections, add to cart, and checkout with a sweet, playful shopping experience.",
+      "tags": ["Flutter", "E-Commerce", "Firebase", "Payments", "AdMob"],
+      "highlights": ["Product catalog with categories", "Cart & checkout flow", "Order tracking notifications"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vcknt.candyfandy&hl=en",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/aOr6N2uw7b7jqR2MP671Tksp46tVp4AN-dIy1u6qatShfImcxeusKUPtXmpI50pd-AedxuaX5mBV2oLdRmPcHMg=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/p4WpImOZ7mbp5PK8ZpNs4fs-RwkrF6FDRv8nj5nKNslFLV1sfqzYQXWN9nuyRKxTO2RRpDfPZLB-KwG4I3A6fQ=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/ud3MHoUBtUvuLErjrGE6H0cBIL5HgFpCFDi2_yB6qSl-ObebbTvy5tvhghBbpodXPseNSIii8SypUxckNnnANqE=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/Ztwb8t0O46Kum7icvzzsBUP52PvOR2K3rLZ-fkC6e95NxlQlIz7YBZrNbYh6tosSMeIz6DzK-ulhTa2LXbJivw=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/I6h26SrE70Ne8PJPIezctkNDQSbyLqnrUcOCfLhPwb_L2tCjSSrnC6m44M1usWTwaTG-TSZHi-K-usx8LhZU=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/53qsFxFoTHu4MoRn4HmlwXyOA6-LBsnGRTkJkb62v4F6vTzhFbaw9DZqxYJHOxhVl7y-WgoZ-roMb_6oqP8GK0o=w1052-h592-rw",
+        "https://play-lh.googleusercontent.com/91wm6h93-AgI747DEhlmyxSRjAl78qIHVP6YvGtFgwSNQYmvyrsjZWXllcuqcj0l7tEHbsV9hV5agtFoy4P-RMY=w1052-h592-rw"
+      ]
+    },
+    {
+      "name": "KreziCart",
+      "description": "Full-featured e-commerce app with cart, checkout, order tracking, push notifications and AdMob integration.",
+      "tags": ["Flutter", "E-Commerce", "Firebase", "AdMob", "FCM"],
+      "highlights": ["Full checkout flow", "Order status notifications", "Ad monetisation"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.krezicart",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/Op0l0KtFr8YtBLE66PIc_7fHrGksuEN_ZVAfnsnCl8y15vgkpc2IE0gRop_av0H97So=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/nvjQfX5YICVOjEO54DXK4BgtTWE9PCHNJ_5nxAgvUhV5TJxGsYGzLmt8SfwmcwbPjsI0=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/p7h952fDRnrjf9lAI-KxgtLQ7M9gMAHCpaCRt-ljulJTj-QA4AmHa8Rn10jGhCaEqroa=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/lL4TLJ5Oiw8r32faXWaSQS3jn21BOLCVYgXgfTQN0zutdKmwpsbwuqLrYUHFm5Bh8Fc=w1052-h592-rw"
+      ]
+    },
+    {
+      "name": "GBK Tour",
+      "description": "Explore picnic spots in Gilgit, view nearby hotels with 3D previews, and email them directly for booking.",
+      "tags": ["Flutter", "Maps", "Travel", "3D Views", "Deep Links"],
+      "highlights": ["Interactive map exploration", "Deep linking to hotels", "Offline-first with Hive"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vconekt.gbk_tour",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/IYFu6SBwlEqZyBngdJTz_Vgn_mNMscctjbs2IH15fmfcFUeRzIoPyzYMC3_mw-MunGY=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/SpktLF0pj46Ts-pKpu9hj9I3RAdutwiW1vOdYctVBtqkIQ32O2ygqwIHWQNAv2I-Vw=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/mBMn1h_jyXIGqadtHDi6t8Kbxjp6AwDkhykjmOlzFC99u5XaAxUgx8SGxuFO_7X_zH0=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/qwkNTKYkhpW7NkdRw04z-kF2FRwn2mxOh5HEtZiB-3LKUS_ZvhYiWk1BtwV_V6X0bZw=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Vconekt Radio",
+      "description": "Stream radio channels from around the world — browse by country, genre, or language and enjoy live audio with a sleek playback experience.",
+      "tags": ["Flutter", "Audio Streaming", "REST API", "BLoC"],
+      "highlights": ["Global radio directory", "Background audio playback", "Search by country & genre"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.vconekt.vconekt_radio",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/_99AsKVh-g9XycLcL7F6bVaiAwrMb_PnTVtl9n3eFAtdU3xktrP_KT6t18xADaWFYw=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/_EBHsEysLJOyDunTQ_IpJ_jk8EEgnbT89pVYbYeUOoPGpDurWwCudRHY9TtOAvzoqfM=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/ex6QUbwlw5uqtaLeDPE3DeZghWsfXx66xzBYJ7gkAfSjzsR7C-bqWIWTBm7bvBXX5-pD=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/J1aFnarUBUi6GWc6f9eYCeALLencQVqYMp7KSuS-mJarDh9Hk35T_EVPByn-Okob7lZ1=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/EQ9UGKBWsKae2QXpETUn0EENibD63hPEPGz05UDGhkyjxGcNZdFYBixuzeiltAF5Eg=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "DevOnce",
+      "description": "Secure financial management app for submitting transfers, rollovers, and tracking capital statements with biometric authentication.",
+      "tags": ["Flutter", "Finance", "Biometrics", "Firebase", "REST API"],
+      "highlights": ["Fingerprint & face recognition login", "Real-time capital & profit tracking", "Role-based user/sub-user management"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.app.devonce",
+          "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/ikW3k7Oj1Vp9aTExk8F7fJeMUxcg_umjlzWdN3W_edRgYbO4GeFUMlsn11Fdc8YbUKzo0bhwoII6w90ZYYIy9RI=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/YCnlKD3gWeMNniQ_h0bdiF-fDJFesH3A0heaLxZF3XIMNkQK6nOU0Jc07kZ8uYfU_E8VPDuJNnmYemZh3qj7Gg=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/z8Di-6gjllKgRSHbyVPdahrYDHcgwgt2pXdFf6Z5RbCFCVGNOsLENZyxCTpzeW4yTOeguQ1nPMnlPEWg6EsxEF4=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/ybArkHpywRYp635lcj9ZQZL2TbkScx-TEELgIvxkurfTt2yxks7hCKOayI5dxmnaMey6OMWKBvgn6Ucjq4VO4J0=w5120-h2880-rw",
+"https://play-lh.googleusercontent.com/8KgU32icxQHjK31KSd4Wzt7rF_ouvo0g4k5NywZRJNoBqgAw1svJ7g1dmSFZnTDlOMl4bmKfWfETY32TiJKlQw=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Me2uPay",
+      "description": "Digital platform for fast, secure mobile top-ups — send airtime to friends and family across borders with transparent pricing and instant delivery.",
+      "tags": ["Flutter", "Payments", "Telecom API", "Encryption", "REST API"],
+      "highlights": ["Instant cross-border airtime delivery", "Secure encrypted transactions", "Multi-country operator support"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.me2upay.me2upay",
+       "appStore":null,
+      "images":[
+        "https://play-lh.googleusercontent.com/hgZLo4c-KfCe2H1TEkWHh50tQGRWK7j3dQJBCf07FHcMSy8LPDU7T2xefwuT9WLOvhWKraYND7nMNSW6gsnO=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/8qtWTsWbvgeaxj5IcJvaDYUs-vF2rPVTBldCwpLA9V-yvRTlDGio1aylZqFldNm34IweV2R94M61j-tiUFCgbw=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/iouXv6HpIH7mLu87DZUCg23LMSoFLmrPHBMLOt3-j0AYdIkJuK6a8m5lPQHy_ZLeVjLCurlwpd61YENnHVLl=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/Fls2uH9MskTESyD1AcCu1H5NGk4GDNoNIkmj63r2adx5KIC062UU038wpv4jEV_8qlpj8LyDeSbWtpzGHtahLA=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/LsawSIeY6SdWddqXZZsfsRHSxD4WK9BO3svAKl3Brzrqa23HeRVrOIA9RO7GMGQ8SpN9L5SrxRJ_58FWKhZVb8Y=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/eoTNEBpSw4aD0oYn3Do6Cf5swT5OBjPs-cvL4OdME7JYlMrhyZ0QQOB2AHj_EDCvVwMLVeA4bYk4SDSYeym8cw=w5120-h2880-rw",
+        "https://play-lh.googleusercontent.com/8D-R9tBzotzg0rvwpiM30s9DtH6w1Fpmtz4zPzDtuBD8Tn-OvWN4LxZxbD1PNA7m9sv_RwPvQR8v7_fO4K1hGQ=w5120-h2880-rw"
+      ]
+    },
+    {
+      "name": "Malik Opal",
+      "description": "Malik Opal app is about to user data to check personal profile anytime.",
+      "tags": ["Flutter", "Payments", "Finance","Animation","CI/CD","Socket.IO","Investment", "Encryption", "REST API"],
+      "highlights": ["Secure Authentication", "View Capital", "Closing Requests",
+    "Capital History","Payment History","Recieved Amount","Bi-monthly Ratio","Closing Payment", "Update Bank Info","Last Amount Deposit","Amount Withdrawn"],
+      "playStore": "https://play.google.com/store/apps/details?id=com.malikopal.app&hl=en",
+      "appStore":"https://apps.apple.com/us/app/malik-opal/id6476767224",
+      "images":[
+       "https://play-lh.googleusercontent.com/O_vJqYkk954THlVNz6IuIVqXmpDBai9f_7vy_nh1g3oFfuFMy0BfurQ3sEMtI9T3UA=w1052-h592-rw",
+       "https://play-lh.googleusercontent.com/W447MPHTI_o6vndJnPym2f2XWpthn5GQUG7EuLGfsBt9rfzNktR6vOjL7czeKpPNbg=w1052-h592-rw",
+       "https://play-lh.googleusercontent.com/IILv5rDc9Zq78I5dRDvKVsVJbNSwEUL2RMfB47qqUOP8AvRb4ZNA4nH2Cg0yfOuxKg=w1052-h592-rw",
+       "https://play-lh.googleusercontent.com/xOiZR49ABLeMw8Vm2uCM-hodPa6ezkIfPxfKMwltN5r06RUGns-UgG6k9YfVAjb8k7E=w1052-h592-rw",
+       "https://play-lh.googleusercontent.com/iRM9C_5tly-mfB0A0qqxTOPLOTyz0mLQNtqLkxKiuoy8eY6QG0qpjo48Bcmx7eULUTY=w1052-h592-rw"
+      ]
+    }
+  ]
+}
